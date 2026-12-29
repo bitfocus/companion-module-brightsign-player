@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "brightsign-player",
+	"name": "brightsign-player",
+	"shortname": "BrightSign",
+	"description": "Controls BrightSign players over UDP",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-brightsign-player.git",
+	"bugs": "https://github.com/bitfocus/companion-module-brightsign-player/issues",
+	"maintainers": [
+		{
+			"name": "Jeffrey Davidsz",
+			"email": "jeffrey.davidsz@vicreo.eu"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "BrightSign",
+	"products": ["Player"],
+	"keywords": ["Media"]
+}
